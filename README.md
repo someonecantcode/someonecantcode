@@ -7,12 +7,11 @@
 
 ![Metrics](/github-metrics.svg)
 
-
+<!-- 
 ## Fun Games
 <p align="left">
   <a href="https://github.com/someonecantcode/Mario64"><img width="278" src="./profile/repo-Mario64.svg" alt="Mario64 repository card"></a>
   <a href="https://github.com/someonecantcode/nzp"><img width="278" src="./profile/repo-nzp.svg" alt="nzp repository card"></a>
   <a href="https://github.com/someonecantcode/webXash"><img width="278" src="./profile/repo-webXash.svg" alt="webXash repository card"></a>
 </p>
-
-
+-->
