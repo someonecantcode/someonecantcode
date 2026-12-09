@@ -9,7 +9,7 @@
 
 ## ML
 <p align="left">
-  <a href="https://github.com/someonecantcode/diffusion-transformer"><img height="100" width="250" src="./profile/repo-diffusion-transformer.svg" alt="Mario64 repository card"></a>
-  <a href="https://github.com/someonecantcode/VarationalAutoencoder"><img height="100" width="250" src="./profile/repo-VarationalAutoencoder.svg" alt="nzp repository card"></a>
-  <a href="https://github.com/someonecantcode/nn-pract"><img height="100" width="250" src="./profile/repo-nn-pract.svg" alt="webXash repository card"></a>
+  <a href="https://github.com/someonecantcode/diffusion-transformer"><img height="90" src="./profile/repo-diffusion-transformer.svg" alt="Mario64 repository card"></a>
+  <a href="https://github.com/someonecantcode/VarationalAutoencoder"><img height="90" src="./profile/repo-VarationalAutoencoder.svg" alt="nzp repository card"></a>
+  <a href="https://github.com/someonecantcode/nn-pract"><img height="90" src="./profile/repo-nn-pract.svg" alt="webXash repository card"></a>
 </p>
