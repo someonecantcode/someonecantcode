@@ -21,28 +21,52 @@ jobs:
         with:
           ref: ${{ github.ref_name }} # latest branch tip, even on re-runs
 
-      - name: Generate Mario64 repo card
+      # - name: Generate Mario64 repo card
+      #   uses: stats-organization/github-readme-stats-action@v2
+      #   with:
+      #     card: pin
+      #     options: username=${{ github.repository_owner }}&repo=Mario64&theme=react&bg_color=1F222E&title_color=F8D866&hide_border=true&icon_color=F8D866&show_icons=false
+      #     path: profile/repo-Mario64.svg
+      #     token: ${{ secrets.GITHUB_TOKEN }}
+
+      # - name: Generate nzp repo card
+      #   uses: stats-organization/github-readme-stats-action@v2
+      #   with:
+      #     card: pin
+      #     options: username=${{ github.repository_owner }}&repo=nzp&theme=react&bg_color=1F222E&title_color=F8D866&hide_border=true&icon_color=F8D866&show_icons=false
+      #     path: profile/repo-nzp.svg
+      #     token: ${{ secrets.GITHUB_TOKEN }}
+
+      # - name: Generate webXash repo card
+      #   uses: stats-organization/github-readme-stats-action@v2
+      #   with:
+      #     card: pin
+      #     options: username=${{ github.repository_owner }}&repo=webXash&theme=react&bg_color=1F222E&title_color=F8D866&hide_border=true&icon_color=F8D866&show_icons=false
+      #     path: profile/repo-webXash.svg
+      #     token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate diffusion-transformer repo card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=Mario64&theme=react&bg_color=1F222E&title_color=F8D866&hide_border=true&icon_color=F8D866&show_icons=false
-          path: profile/repo-Mario64.svg
+          options: username=${{ github.repository_owner }}&repo=diffusion-transformer&theme=react&bg_color=1F222E&title_color=F8D866&hide_border=true&icon_color=F8D866&show_icons=false
+          path: profile/repo-diffusion-transformer.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate nzp repo card
+      - name: Generate VAE repo card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=nzp&theme=react&bg_color=1F222E&title_color=F8D866&hide_border=true&icon_color=F8D866&show_icons=false
-          path: profile/repo-nzp.svg
+          options: username=${{ github.repository_owner }}&repo=VarationalAutoencoder&theme=react&bg_color=1F222E&title_color=F8D866&hide_border=true&icon_color=F8D866&show_icons=false
+          path: profile/repo-VarationalAutoencoder.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate webXash repo card
+      - name: Generate nn-pract repo card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=webXash&theme=react&bg_color=1F222E&title_color=F8D866&hide_border=true&icon_color=F8D866&show_icons=false
-          path: profile/repo-webXash.svg
+          options: username=${{ github.repository_owner }}&repo=nn-pract&theme=react&bg_color=1F222E&title_color=F8D866&hide_border=true&icon_color=F8D866&show_icons=false
+          path: profile/repo-nn-pract.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit repo cards
