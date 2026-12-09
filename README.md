@@ -7,11 +7,9 @@
 
 ![Metrics](/github-metrics.svg)
 
-<!-- 
-## Fun Games
+## ML
 <p align="left">
-  <a href="https://github.com/someonecantcode/Mario64"><img width="278" src="./profile/repo-Mario64.svg" alt="Mario64 repository card"></a>
-  <a href="https://github.com/someonecantcode/nzp"><img width="278" src="./profile/repo-nzp.svg" alt="nzp repository card"></a>
-  <a href="https://github.com/someonecantcode/webXash"><img width="278" src="./profile/repo-webXash.svg" alt="webXash repository card"></a>
+  <a href="https://github.com/someonecantcode/diffusion-transformer"><img height="100" src="./profile/repo-diffusion-transformer.svg" alt="Mario64 repository card"></a>
+  <a href="https://github.com/someonecantcode/VarationalAutoencoder"><img height="100" src="./profile/repo-VarationalAutoencoder.svg" alt="nzp repository card"></a>
+  <a href="https://github.com/someonecantcode/nn-pract"><img height="100" src="./profile/repo-nn-pract.svg" alt="webXash repository card"></a>
 </p>
--->
