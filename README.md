@@ -9,7 +9,7 @@
 
 ## ML
 <p align="left">
-  <a href="https://github.com/someonecantcode/diffusion-transformer"><img height="90" src="./profile/repo-diffusion-transformer.svg" alt="Mario64 repository card"></a>
-  <a href="https://github.com/someonecantcode/vae"><img height="90" src="./profile/repo-vae.svg" alt="nzp repository card"></a>
-  <a href="https://github.com/someonecantcode/nn-pract"><img height="90" src="./profile/repo-nn-pract.svg" alt="webXash repository card"></a>
+  <a href="https://github.com/someonecantcode/diffusion-transformer"><img height="90" src="./profile/repo-diffusion-transformer.svg" alt="mmDiT repository card"></a>
+  <a href="https://github.com/someonecantcode/vae"><img height="90" src="./profile/repo-vae.svg" alt="vae repository card"></a>
+  <a href="https://github.com/someonecantcode/nn-pract"><img height="90" src="./profile/repo-nn-pract.svg" alt="nn-pract repository card"></a>
 </p>
