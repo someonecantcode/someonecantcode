@@ -57,8 +57,8 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=VarationalAutoencoder&theme=react&bg_color=1F222E&title_color=F8D866&hide_border=true&icon_color=F8D866&show_icons=false
-          path: profile/repo-VarationalAutoencoder.svg
+          options: username=${{ github.repository_owner }}&repo=vae&theme=react&bg_color=1F222E&title_color=F8D866&hide_border=true&icon_color=F8D866&show_icons=false
+          path: profile/repo-vae.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate nn-pract repo card
